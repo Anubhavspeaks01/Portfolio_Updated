@@ -84,25 +84,14 @@ export default function Navbar({ onOpenCommandMenu, resumeUrl = "/resume.pdf" }:
             href="/"
             className="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 rounded-lg p-1"
           >
-            <div className="relative w-10 h-10 rounded-xl bg-gradient-to-br from-blue-500 via-violet-600 to-cyan-400 p-[1.5px] transition-transform duration-300 group-hover:scale-105 shadow-md shadow-blue-500/20 shrink-0">
-              <div className="w-full h-full bg-[#080B14] rounded-[10px] overflow-hidden relative">
-                <Image
-                  src="/anubhavpic.jpeg"
-                  alt="Anubhav Singh"
-                  fill
-                  className="object-cover object-top"
-                />
-              </div>
-            </div>
-            <div className="flex flex-col">
-              <span className="font-semibold text-sm tracking-tight text-white group-hover:text-blue-400 transition-colors">
-                Anubhav Singh
-              </span>
+            <div className="flex flex-col items-start">
+              <span className="font-semibold text-sm tracking-tight text-white group-hover:text-blue-400 transition-colors">Anubhav Singh</span>
               <span className="text-[11px] font-mono text-slate-400 flex items-center gap-1">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                AI / ML Engineer
+                Software Engineer
               </span>
             </div>
+
           </Link>
 
           {/* Desktop Navigation */}
