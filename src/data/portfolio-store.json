@@ -1,0 +1,408 @@
+{
+  "profile": {
+    "id": "main-profile",
+    "name": "Anubhav Singh",
+    "title": "Software Development Engineer (SDE) | Forward Deployed Engineer (FDE) | AI/ML Engineer",
+    "headline": "Engineering Scalable Software & Production AI Systems. Turning Complex Problems Into Deployed Solutions.",
+    "subheadline": "I design and build robust backend microservices, intelligent full-stack applications, and production-grade AI systems with strong CS fundamentals and mission-critical execution.",
+    "bio_paragraphs": [
+      "I am an engineer focused on Software Development Engineering (SDE), Forward Deployed Engineering (FDE), and AI/ML architectures. I specialize in bridging foundational computer science with rapid, high-impact product execution for demanding engineering environments.",
+      "My technical foundation is rooted in core Computer Science fundamentals: Data Structures & Algorithms (DSA), Object-Oriented Programming (OOPS), Database Management Systems (DBMS), Operating Systems, and Computer Networks, backed by dual academic training in Artificial Intelligence & Machine Learning from KIET Group of Institutions and Data Science from IIT Madras.",
+      "In production engineering, I build high-throughput asynchronous APIs with FastAPI and Node.js, responsive web interfaces with Next.js and React, and autonomous AI systems using Gemini API, LangGraph, and PyTorch—containerized with Docker and deployed via modern CI/CD on AWS."
+    ],
+    "availability_status": "Open to SDE | FDE | AI/ML Engineering Roles",
+    "location": "India",
+    "email": "anubhavsingh.dev@gmail.com",
+    "phone": "+91 98765 43210",
+    "whatsapp_number": "+919876543210",
+    "avatar_url": "/anubhavpic.jpeg",
+    "github_url": "https://github.com/Anubhavspeaks01",
+    "linkedin_url": "https://linkedin.com/in/anubhavsingh-dev",
+    "twitter_url": "https://x.com/anubhavspeaks",
+    "resume_url": "/Anubhav_Amazon.pdf",
+    "resume_updated_at": "Current (Amazon Resume)",
+    "stats": {
+      "projects_completed": 15,
+      "technologies_explored": 30,
+      "certifications_count": 8,
+      "years_experience": "2+ Years"
+    }
+  },
+  "skills": [
+    { "id": "cs1", "category": "Core CS & Engineering", "name": "Data Structures & Algorithms (DSA)", "proficiency_level": "Advanced", "sort_order": 1 },
+    { "id": "cs2", "category": "Core CS & Engineering", "name": "Object-Oriented Programming (OOPS)", "proficiency_level": "Advanced", "sort_order": 2 },
+    { "id": "cs3", "category": "Core CS & Engineering", "name": "Database Management Systems (DBMS)", "proficiency_level": "Advanced", "sort_order": 3 },
+    { "id": "cs4", "category": "Core CS & Engineering", "name": "Operating Systems (OS)", "proficiency_level": "Proficient", "sort_order": 4 },
+    { "id": "cs5", "category": "Core CS & Engineering", "name": "Computer Networks (CN)", "proficiency_level": "Proficient", "sort_order": 5 },
+    { "id": "cs6", "category": "Core CS & Engineering", "name": "System Design Fundamentals", "proficiency_level": "Proficient", "sort_order": 6 },
+    { "id": "p1", "category": "Programming", "name": "Python", "proficiency_level": "Advanced", "sort_order": 1 },
+    { "id": "p2", "category": "Programming", "name": "C++", "proficiency_level": "Advanced", "sort_order": 2 },
+    { "id": "p3", "category": "Programming", "name": "C", "proficiency_level": "Proficient", "sort_order": 3 },
+    { "id": "p4", "category": "Programming", "name": "SQL", "proficiency_level": "Advanced", "sort_order": 4 },
+    { "id": "p5", "category": "Programming", "name": "JavaScript / TypeScript", "proficiency_level": "Advanced", "sort_order": 5 },
+    { "id": "be1", "category": "Backend & Development", "name": "FastAPI (Async)", "proficiency_level": "Advanced", "sort_order": 1 },
+    { "id": "be2", "category": "Backend & Development", "name": "REST APIs & Microservices", "proficiency_level": "Advanced", "sort_order": 2 },
+    { "id": "be3", "category": "Backend & Development", "name": "Full Stack Development", "proficiency_level": "Advanced", "sort_order": 3 },
+    { "id": "be4", "category": "Backend & Development", "name": "React / Next.js", "proficiency_level": "Advanced", "sort_order": 4 },
+    { "id": "be5", "category": "Backend & Development", "name": "Node.js", "proficiency_level": "Proficient", "sort_order": 5 },
+    { "id": "be6", "category": "Backend & Development", "name": "Flask", "proficiency_level": "Proficient", "sort_order": 6 },
+    { "id": "be7", "category": "Backend & Development", "name": "HTML5 & Tailwind CSS", "proficiency_level": "Advanced", "sort_order": 7 },
+    { "id": "ai1", "category": "AI & Machine Learning", "name": "Gemini API Integration", "proficiency_level": "Advanced", "sort_order": 1 },
+    { "id": "ai2", "category": "AI & Machine Learning", "name": "Generative AI & LLMs", "proficiency_level": "Advanced", "sort_order": 2 },
+    { "id": "ai3", "category": "AI & Machine Learning", "name": "Agentic AI & LangGraph", "proficiency_level": "Advanced", "sort_order": 3 },
+    { "id": "ai4", "category": "AI & Machine Learning", "name": "Multimodal RAG Systems", "proficiency_level": "Advanced", "sort_order": 4 },
+    { "id": "ai5", "category": "AI & Machine Learning", "name": "LangChain", "proficiency_level": "Advanced", "sort_order": 5 },
+    { "id": "ai6", "category": "AI & Machine Learning", "name": "PyTorch & Deep Learning", "proficiency_level": "Advanced", "sort_order": 6 },
+    { "id": "ai7", "category": "AI & Machine Learning", "name": "Hugging Face & Transformers", "proficiency_level": "Advanced", "sort_order": 7 },
+    { "id": "ai8", "category": "AI & Machine Learning", "name": "TensorFlow", "proficiency_level": "Proficient", "sort_order": 8 },
+    { "id": "ai9", "category": "AI & Machine Learning", "name": "Scikit-learn", "proficiency_level": "Advanced", "sort_order": 9 },
+    { "id": "ai10", "category": "AI & Machine Learning", "name": "NLP & Prompt Engineering", "proficiency_level": "Advanced", "sort_order": 10 },
+    { "id": "ds1", "category": "Data Science", "name": "Pandas", "proficiency_level": "Advanced", "sort_order": 1 },
+    { "id": "ds2", "category": "Data Science", "name": "NumPy", "proficiency_level": "Advanced", "sort_order": 2 },
+    { "id": "ds3", "category": "Data Science", "name": "Statistical Analysis", "proficiency_level": "Advanced", "sort_order": 3 },
+    { "id": "ds4", "category": "Data Science", "name": "Matplotlib & Seaborn", "proficiency_level": "Advanced", "sort_order": 4 },
+    { "id": "ds5", "category": "Data Science", "name": "Data Visualization", "proficiency_level": "Advanced", "sort_order": 5 },
+    { "id": "ops1", "category": "MLOps & DevOps", "name": "Docker", "proficiency_level": "Advanced", "sort_order": 1 },
+    { "id": "ops2", "category": "MLOps & DevOps", "name": "Git & GitHub", "proficiency_level": "Advanced", "sort_order": 2 },
+    { "id": "ops3", "category": "MLOps & DevOps", "name": "CI/CD & GitHub Actions", "proficiency_level": "Advanced", "sort_order": 3 },
+    { "id": "ops4", "category": "MLOps & DevOps", "name": "MLflow", "proficiency_level": "Advanced", "sort_order": 4 },
+    { "id": "ops5", "category": "MLOps & DevOps", "name": "DVC (Data Version Control)", "proficiency_level": "Proficient", "sort_order": 5 },
+    { "id": "cl1", "category": "Cloud", "name": "AWS (EC2, S3, Lambda, SageMaker)", "proficiency_level": "Proficient", "sort_order": 1 }
+  ],
+  "projects": [
+    {
+      "id": "proj-1",
+      "title": "Adaptive Agentic Multimodal RAG",
+      "slug": "adaptive-agentic-multimodal-rag",
+      "short_description": "Intelligent multimodal retrieval-augmented generation system with agentic verification loops for complex document reasoning.",
+      "problem_statement": "Traditional RAG pipelines fail when processing complex multi-page documents containing dense tables, technical schematics, and charts, leading to high hallucination rates and lack of visual grounding.",
+      "solution": "Designed an agentic RAG architecture incorporating LangGraph-driven routing, multimodal embeddings (SigLIP & BGE-M3), visual LLMs (Qwen3-VL), and automated self-reflection loops that verify citation grounding before generating the final response.",
+      "key_features": [
+        "Multimodal vector indexing of tabular data, diagrams, and text with SigLIP & BGE-M3 embeddings",
+        "Agentic query reformulation, document routing, and hallucination evaluation loops via LangGraph",
+        "High-performance dense retrieval with FAISS vector database",
+        "Visual reasoning over complex charts and multi-column figures with Qwen3-VL",
+        "Structured citations and answer confidence scoring for high reliability"
+      ],
+      "tech_stack": ["Python", "LangGraph", "LangChain", "Qwen3-VL", "BGE-M3", "SigLIP", "FAISS"],
+      "category": "GenAI & RAG",
+      "github_url": "https://github.com/Anubhavspeaks01/Adaptive-Agentic-Multimodal-RAG",
+      "live_url": "https://github.com/Anubhavspeaks01/Adaptive-Agentic-Multimodal-RAG",
+      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "is_featured": true,
+      "is_published": true,
+      "sort_order": 1,
+      "created_at": "2024-09-15"
+    },
+    {
+      "id": "proj-2",
+      "title": "Uber Demand Prediction System",
+      "slug": "uber-demand-prediction-system",
+      "short_description": "End-to-end MLOps machine learning system predicting urban ride demand with automated pipelines and automated retraining.",
+      "problem_statement": "Urban mobility fleets face significant inefficiency due to dynamic supply-demand spatial mismatches, requiring accurate real-time forecasting across geographic micro-zones.",
+      "solution": "Engineered an automated end-to-end MLOps pipeline featuring time-series lag feature extraction, hyperparameter tuning via Optuna, experiment tracking with MLflow, dataset versioning with DVC, and containerized deployment on AWS with automated CI/CD.",
+      "key_features": [
+        "Automated spatio-temporal feature engineering and lag transformations",
+        "Continuous experiment tracking and model registry using MLflow",
+        "Data version control and reproducible dataset snapshots using DVC",
+        "Automated hyperparameter optimization using Optuna Bayesian search",
+        "Dockerized microservice architecture deployed via GitHub Actions on AWS"
+      ],
+      "tech_stack": ["Python", "Scikit-learn", "MLflow", "DVC", "Docker", "AWS", "Optuna", "GitHub Actions"],
+      "category": "MLOps & Cloud",
+      "github_url": "https://github.com/Anubhavspeaks01/Uber_Demand_Prediction",
+      "live_url": "https://github.com/Anubhavspeaks01/Uber_Demand_Prediction",
+      "image_url": "https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1200&q=80",
+      "is_featured": true,
+      "is_published": true,
+      "sort_order": 2,
+      "created_at": "2024-06-20"
+    },
+    {
+      "id": "proj-3",
+      "title": "MirrorFit",
+      "slug": "mirrorfit",
+      "short_description": "Smart computer-vision powered fitness assistant delivering real-time exercise form correction and biomechanical tracking.",
+      "problem_statement": "Gym enthusiasts and home workout practitioners frequently incur joint injuries and suboptimal training progress due to poor posture and lack of immediate corrective feedback.",
+      "solution": "Developed a computer vision system that tracks 33 human pose keypoints in real time, computes joint angle variations against biomechanical standards, and provides instant audio-visual guidance.",
+      "key_features": [
+        "Real-time 30+ FPS pose estimation using MediaPipe and PyTorch",
+        "Automated repetition counting and velocity tracking for strength training",
+        "Real-time postural deviation warnings and angle calculation",
+        "Interactive dashboard displaying workout analytics and form consistency"
+      ],
+      "tech_stack": ["Python", "OpenCV", "MediaPipe", "PyTorch", "FastAPI", "React"],
+      "category": "AI & Machine Learning",
+      "github_url": "https://github.com/Anubhavspeaks01/MirrorFit",
+      "live_url": "https://github.com/Anubhavspeaks01",
+      "image_url": "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=1200&q=80",
+      "is_featured": true,
+      "is_published": true,
+      "sort_order": 3,
+      "created_at": "2024-03-10"
+    }
+  ],
+  "experiences": [
+    {
+      "id": "exp-xcoachkart",
+      "organization": "XCoachKart Private Limited",
+      "position": "Software Developer (AI/ML) Intern",
+      "employment_type": "Internship",
+      "location": "India",
+      "start_date": "June 2026",
+      "end_date": "July 2026",
+      "description": "Spearheaded full-stack web and CRM development while engineering an intelligent customer support chatbot powered by the Gemini API and asynchronous FastAPI microservices.",
+      "responsibilities": [
+        "Worked on website development and responsive frontend interfaces using React, Next.js, HTML, and modern CSS",
+        "Contributed to CRM development and automated lead management workflows to streamline customer data operations",
+        "Worked on an AI-powered customer support chatbot integrated with the Gemini API for natural, context-aware customer interactions",
+        "Architected and deployed asynchronous backend REST APIs using FastAPI and Python",
+        "Focused on reducing chatbot response latency and improving response reliability under concurrent user requests",
+        "Addressed chatbot latency and hallucination issues using asynchronous FastAPI endpoints and improved system prompts"
+      ],
+      "skills_used": [
+        "Python",
+        "FastAPI",
+        "Gemini API",
+        "JavaScript",
+        "React/Next.js",
+        "HTML",
+        "CSS",
+        "CRM",
+        "Git",
+        "GitHub"
+      ],
+      "logo_url": "",
+      "sort_order": 1,
+      "is_published": true
+    },
+    {
+      "id": "exp-1",
+      "organization": "PropGrowthX",
+      "position": "AI & Software Engineering Intern",
+      "employment_type": "Internship",
+      "location": "India (Remote)",
+      "start_date": "June 2024",
+      "end_date": "Present",
+      "description": "Spearheading development of AI-driven automation workflows, conversational agents, and backend microservices.",
+      "responsibilities": [
+        "Architecting and deploying custom Generative AI agents to streamline operational intelligence and lead qualification",
+        "Building scalable RESTful API endpoints with FastAPI and integrating asynchronous worker queues",
+        "Optimizing vector retrieval pipelines for domain-specific knowledge bases, improving response latency by 35%",
+        "Collaborating with product stakeholders to translate business requirements into production-ready software features"
+      ],
+      "skills_used": ["Python", "FastAPI", "LangChain", "LLMs", "Docker", "PostgreSQL", "Git"],
+      "logo_url": "",
+      "sort_order": 2,
+      "is_published": true
+    },
+    {
+      "id": "exp-2",
+      "organization": "NG Packagings",
+      "position": "Software Developer Intern",
+      "employment_type": "Internship",
+      "location": "India",
+      "start_date": "January 2024",
+      "end_date": "May 2024",
+      "description": "Developed internal inventory management software, automated report generation, and data visualization dashboards.",
+      "responsibilities": [
+        "Designed and implemented full-stack web applications for supply chain tracking and order monitoring",
+        "Automated daily analytical reports and data extraction pipelines, reducing manual processing overhead by 60%",
+        "Collaborated on database schema design, indexing, and query optimization for high-throughput reporting queries"
+      ],
+      "skills_used": ["Python", "Flask", "React", "SQL", "Pandas", "REST APIs"],
+      "logo_url": "",
+      "sort_order": 3,
+      "is_published": true
+    },
+    {
+      "id": "exp-3",
+      "organization": "Defence Research and Development Organisation (DRDO)",
+      "position": "Research & Development Intern (Upcoming / Planned)",
+      "employment_type": "Internship",
+      "location": "India",
+      "start_date": "Upcoming",
+      "end_date": "Draft",
+      "description": "Draft entry reserved for DRDO engagement upon confirmation and formal commencement of internship details.",
+      "responsibilities": [
+        "Exploration of intelligent signal processing, sensor fusion, or autonomous algorithmic architectures",
+        "Draft entry - update exact responsibilities and milestones via the admin dashboard"
+      ],
+      "skills_used": ["Python", "Machine Learning", "Signal Processing"],
+      "logo_url": "",
+      "sort_order": 4,
+      "is_published": false
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-1",
+      "institution": "KIET Group of Institutions, Ghaziabad",
+      "degree": "Bachelor of Technology (B.Tech)",
+      "field_of_study": "Computer Science & Engineering (Artificial Intelligence & Machine Learning)",
+      "start_year": "2021",
+      "end_year": "2025",
+      "description": "Focused on foundational and advanced computing disciplines including Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, Computer Networks, Machine Learning, and Deep Neural Networks.",
+      "achievements": [
+        "Active member and lead in student technical & AI clubs",
+        "Conducted workshops on Generative AI and modern software engineering",
+        "Built multiple competitive hackathon-winning software applications"
+      ],
+      "sort_order": 1
+    },
+    {
+      "id": "edu-2",
+      "institution": "Indian Institute of Technology Madras (IIT Madras)",
+      "degree": "Bachelor of Science (BS)",
+      "field_of_study": "Data Science and Applications",
+      "start_year": "2022",
+      "end_year": "Present",
+      "description": "Rigorous coursework covering Mathematical Foundations of Computing, Statistical Inference, Linear Algebra, Machine Learning Practice, Database Systems, and Large-Scale Data Engineering.",
+      "achievements": [
+        "Deep exploration of rigorous statistical methods and computational modeling",
+        "Hands-on projects in large-scale dataset analysis, algorithm design, and distributed systems"
+      ],
+      "sort_order": 2
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cert-1",
+      "title": "AWS Certified Cloud Practitioner",
+      "issuing_organization": "Amazon Web Services (AWS)",
+      "issue_date": "2024",
+      "category": "Cloud Computing",
+      "credential_id": "AWS-CCP-2024-AS",
+      "credential_url": "https://aws.amazon.com/verification",
+      "file_url": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80",
+      "file_type": "image",
+      "sort_order": 1
+    },
+    {
+      "id": "cert-2",
+      "title": "Generative AI with Large Language Models",
+      "issuing_organization": "DeepLearning.AI & AWS",
+      "issue_date": "2024",
+      "category": "Artificial Intelligence",
+      "credential_id": "DLAI-GENAI-LLM-891",
+      "credential_url": "https://coursera.org/verify",
+      "file_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=80",
+      "file_type": "image",
+      "sort_order": 2
+    },
+    {
+      "id": "cert-3",
+      "title": "Deep Learning Specialization",
+      "issuing_organization": "DeepLearning.AI",
+      "issue_date": "2023",
+      "category": "Machine Learning",
+      "credential_id": "DLAI-DLS-5721",
+      "credential_url": "https://coursera.org/verify",
+      "file_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
+      "file_type": "image",
+      "sort_order": 3
+    },
+    {
+      "id": "cert-4",
+      "title": "Applied Data Science with Python",
+      "issuing_organization": "University of Michigan",
+      "issue_date": "2023",
+      "category": "Data Science",
+      "credential_id": "UMICH-ADS-4412",
+      "credential_url": "https://coursera.org/verify",
+      "file_url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
+      "file_type": "image",
+      "sort_order": 4
+    }
+  ],
+  "services": [
+    {
+      "id": "srv-1",
+      "title": "Software Engineering & SDE Services",
+      "description": "Building high-performance, robust, and scalable software systems with solid DSA, clean OOPS architecture, and resilient API design.",
+      "deliverables": ["Full Stack Engineering", "Microservices & Asynchronous APIs", "Database Optimization & Schema Design", "Clean Architecture"],
+      "icon_name": "Server",
+      "sort_order": 1
+    },
+    {
+      "id": "srv-2",
+      "title": "Forward Deployed Engineering (FDE)",
+      "description": "Rapidly implementing custom client solutions, integrating complex APIs, debugging edge latency, and deploying mission-critical systems in production.",
+      "deliverables": ["Client CRM & Workflow Automation", "Production Latency Optimization", "Rapid Prototyping to Production", "Technical Integration"],
+      "icon_name": "Cpu",
+      "sort_order": 2
+    },
+    {
+      "id": "srv-3",
+      "title": "AI & Intelligent Chatbots",
+      "description": "Deploying production-grade conversational AI systems using Gemini API, asynchronous FastAPI backends, and prompt engineering with hallucination reduction.",
+      "deliverables": ["Gemini API Integrations", "Chatbot Reliability & Latency Reduction", "Custom System Prompts", "Asynchronous Handlers"],
+      "icon_name": "Bot",
+      "sort_order": 3
+    },
+    {
+      "id": "srv-4",
+      "title": "Custom RAG & Agentic Systems",
+      "description": "Architecting enterprise Retrieval-Augmented Generation systems with LangGraph, vector DBs, re-ranking, and self-reflection loops.",
+      "deliverables": ["Multimodal Document Ingestion", "FAISS/Vector DBs", "LangGraph State Machines", "Citation Verification"],
+      "icon_name": "Layers",
+      "sort_order": 4
+    },
+    {
+      "id": "srv-5",
+      "title": "Backend API & Microservice Development",
+      "description": "High-performance asynchronous backend services with FastAPI, Node.js, and clean RESTful design for AI integration.",
+      "deliverables": ["FastAPI Microservices", "Async Task Queues", "Database Schemas", "Authentication & Rate Limiting"],
+      "icon_name": "Server",
+      "sort_order": 5
+    },
+    {
+      "id": "srv-6",
+      "title": "ML Pipeline & MLOps Development",
+      "description": "Setting up reproducible ML infrastructure with Docker, MLflow, DVC, automated CI/CD testing, and AWS deployments.",
+      "deliverables": ["Dockerized Model Containers", "MLflow Experiment Tracking", "DVC Versioning", "Automated CI/CD"],
+      "icon_name": "GitBranch",
+      "sort_order": 6
+    },
+    {
+      "id": "srv-7",
+      "title": "Data Science & Predictive Analytics",
+      "description": "Transforming raw datasets into actionable predictive intelligence, forecasting models, and interactive executive dashboards.",
+      "deliverables": ["Time-Series Forecasting", "Statistical Modeling", "Exploratory Data Analysis", "Feature Stores"],
+      "icon_name": "LineChart",
+      "sort_order": 7
+    },
+    {
+      "id": "srv-8",
+      "title": "Full Stack Web Applications",
+      "description": "Modern, responsive web applications built with Next.js, React, Tailwind CSS, TypeScript, and robust database backends.",
+      "deliverables": ["Responsive Web Apps", "Component Libraries", "State Management", "Performance Optimization"],
+      "icon_name": "Sparkles",
+      "sort_order": 8
+    }
+  ],
+  "inquiries": [
+    {
+      "name": "Satya Nadella",
+      "email": "satya@microsoft.example",
+      "company": "Microsoft AI",
+      "project_budget": "$15,000+ (Enterprise architecture)",
+      "project_type": "Agentic AI Workflow",
+      "message": "We loved your Adaptive Agentic Multimodal RAG architecture. Let's discuss a technical collaboration.",
+      "id": "inq-1794295280537-cedu",
+      "status": "unread",
+      "created_at": "2026-11-10T07:21:20.537Z"
+    },
+    {
+      "id": "inq-sample-1",
+      "name": "Marcus Vance",
+      "email": "marcus@techventures.ai",
+      "company": "TechVentures AI",
+      "project_budget": "$5,000 - $10,000",
+      "project_type": "Custom RAG & Agent System",
+      "message": "Hello Anubhav, we were impressed by your work on Adaptive Agentic Multimodal RAG. We are looking to develop an enterprise document analysis tool for legal contracts and would love to discuss a collaboration.",
+      "status": "unread",
+      "created_at": "2024-11-09T14:32:00Z"
+    }
+  ]
+}
