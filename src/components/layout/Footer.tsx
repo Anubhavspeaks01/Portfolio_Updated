@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowUp, Github, Linkedin, Mail, ShieldCheck, Heart } from "lucide-react";
+import { ArrowUp, Github, Linkedin, Mail, ShieldCheck } from "lucide-react";
 
 interface FooterProps {
   name?: string;

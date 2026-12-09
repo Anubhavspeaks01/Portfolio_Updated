@@ -70,6 +70,11 @@ npm run build
 npm start
 ```
 
+### 4. Lint
+```bash
+npm run lint
+```
+
 ---
 
 ## 🔐 Admin Dashboard Access
